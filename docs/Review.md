@@ -4,18 +4,16 @@
 
 `planPublication()`은 미디어 원본 인덱스와 대체 텍스트를 유지한다. X의 20장 이미지 입력은 기본적으로 4장씩 5개 게시물이 되고, 각 후속 게시물은 직전 게시물에 대한 응답이다. `Separate`는 독립 게시, `Single`은 분할 없이 게시 가능한지 확인한다. 사용자가 고른 묶음 크기는 어댑터 한도를 초과할 수 없다. GIF/영상 단독 게시가 필요한 대상은 원본 순서를 보존하여 별도로 묶는다. 초과 이미지를 버리거나 자동 크롭/영상 변환하지 않는다.
 
-| 대상 | 기본 미디어 묶음 | 초과 처리 |
-| --- | --- | --- |
-| X | 사진 4장, GIF/영상 1개 | 응답 스레드 또는 독립 게시 |
-| Facebook Page | 사진 10장, 영상 1개 | 독립 게시, 사진은 attached_media |
-| Instagram | 캐러셀 10개 | 독립 캐러셀, 긴 캡션은 검토 오류 |
-| Threads | 캐러셀 20개 | 응답 스레드 또는 독립 게시 |
-| Pinterest | 미디어 1개 | 순서가 있는 개별 Pin, 명시적 보드 필요 |
-| Tumblr | NPF 미디어 10개 | 독립 NPF 게시 |
-| Mastodon | 기본 4개 | 응답 스레드, 실제 인스턴스 한도 사전 확인 |
-| LinkedIn | 이미지 20장, 영상 1개 | 독립 게시 |
-| YouTube | 영상 1개 | 영상별 게시, 정적 이미지는 오류 |
-| Pixiv / ArtStation | 사이트 마무리용 전체 미디어 | 검토만 가능, 자동 업로드 불가 |
+- 대상: X; 기본 미디어 묶음: 사진 4장, GIF/영상 1개; 초과 처리: 응답 스레드 또는 독립 게시
+- 대상: Facebook Page; 기본 미디어 묶음: 사진 10장, 영상 1개; 초과 처리: 독립 게시, 사진은 attached_media
+- 대상: Instagram; 기본 미디어 묶음: 캐러셀 10개; 초과 처리: 독립 캐러셀, 긴 캡션은 검토 오류
+- 대상: Threads; 기본 미디어 묶음: 캐러셀 20개; 초과 처리: 응답 스레드 또는 독립 게시
+- 대상: Pinterest; 기본 미디어 묶음: 미디어 1개; 초과 처리: 순서가 있는 개별 Pin, 명시적 보드 필요
+- 대상: Tumblr; 기본 미디어 묶음: NPF 미디어 10개; 초과 처리: 독립 NPF 게시
+- 대상: Mastodon; 기본 미디어 묶음: 기본 4개; 초과 처리: 응답 스레드, 실제 인스턴스 한도 사전 확인
+- 대상: LinkedIn; 기본 미디어 묶음: 이미지 20장, 영상 1개; 초과 처리: 독립 게시
+- 대상: YouTube; 기본 미디어 묶음: 영상 1개; 초과 처리: 영상별 게시, 정적 이미지는 오류
+- 대상: Pixiv / ArtStation; 기본 미디어 묶음: 사이트 마무리용 전체 미디어; 초과 처리: 검토만 가능, 자동 업로드 불가
 
 위 숫자는 어댑터의 보수적인 지원 정책이다. 모든 서비스의 계정별 최대치라는 뜻이 아니다. Facebook/Tumblr의 10개와 Instagram의 10개는 현재 어댑터가 검증한 범위를 유지한다. Instagram 앱 자체의 최대 개수와 API 지원을 동일시하지 않는다. Threads 정책은 기존 어댑터의 20개를 유지한다. Meta 문서 직접 읽기가 제한된 경우 공식 Postman 컬렉션을 프로토콜 참고로 사용한다. [공식 Threads 컬렉션](https://www.postman.com/meta/threads/documentation/dht3nzz/threads-api?entity=request-34203612-ee0a2365-9d95-4cbe-8087-1cfb04d38c05), [LinkedIn MultiImage](https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/multiimage-post-api), [X 게시/응답/미디어](https://docs.x.com/x-api/posts/manage-tweets/introduction), [Mastodon 상태](https://docs.joinmastodon.org/methods/statuses/).
 

@@ -40,17 +40,15 @@ Society 요청에는 포함되지 않는다. 원본에는 개인정보가 들어
 그 보관과 접근 정책은 호출자가 정한다. 8 MiB를 넘는 원본 JSON은 복사하거나
 파싱하지 않고 오류를 반환한다.
 
-| 플랫폼 | 인식하는 원본 범위 | 첨부 변환 경계 |
-| --- | --- | --- |
-| X | v2 단일 `data`와 `includes.media`, 텍스트·언어·해시태그 | `attachments.media_keys` 순서 보존, 누락 확장은 미해결 항목으로 유지 |
-| Facebook | 게시물 `message`, 확장된 `attachments.data`와 하위 첨부 | 영상 미리보기 이미지를 영상 원본으로 사용하지 않음 |
-| Instagram / Threads | 단일 미디어, 텍스트·캡션과 확장된 `children.data` | 미확장 캐러셀은 보류 항목과 경고를 반환 |
-| Pinterest | Pin 제목·설명과 `media` | 이미지 `images.originals.url`만 원본 후보로 제공 |
-| Tumblr | Neue Post Format 텍스트·이미지·영상·오디오 블록과 태그 | 텍스트와 미디어의 교차 배치나 서식은 경고하고 원본 JSON을 보존 |
-| Mastodon | Status 텍스트·언어·해시태그·민감 표시와 `media_attachments` | HTML은 호출자가 제공한 변환기가 필요 |
-| LinkedIn | Posts API `commentary`, 단일 `media`, `multiImage.images` | 미디어 URN은 다운로드 URL로 취급하지 않음 |
-| YouTube | Video `snippet`과 `status` | API 메타데이터는 영상 파일이 아니므로 영상 원본 등록이 필요 |
-| Pixiv / ArtStation / 기타 | `ExternalPost`를 통한 앱의 명시적 정규화 | 미검증 네이티브 JSON은 차단 결과 반환 |
+- 플랫폼: X; 인식하는 원본 범위: v2 단일 `data`와 `includes.media`, 텍스트·언어·해시태그; 첨부 변환 경계: `attachments.media_keys` 순서 보존, 누락 확장은 미해결 항목으로 유지
+- 플랫폼: Facebook; 인식하는 원본 범위: 게시물 `message`, 확장된 `attachments.data`와 하위 첨부; 첨부 변환 경계: 영상 미리보기 이미지를 영상 원본으로 사용하지 않음
+- 플랫폼: Instagram / Threads; 인식하는 원본 범위: 단일 미디어, 텍스트·캡션과 확장된 `children.data`; 첨부 변환 경계: 미확장 캐러셀은 보류 항목과 경고를 반환
+- 플랫폼: Pinterest; 인식하는 원본 범위: Pin 제목·설명과 `media`; 첨부 변환 경계: 이미지 `images.originals.url`만 원본 후보로 제공
+- 플랫폼: Tumblr; 인식하는 원본 범위: Neue Post Format 텍스트·이미지·영상·오디오 블록과 태그; 첨부 변환 경계: 텍스트와 미디어의 교차 배치나 서식은 경고하고 원본 JSON을 보존
+- 플랫폼: Mastodon; 인식하는 원본 범위: Status 텍스트·언어·해시태그·민감 표시와 `media_attachments`; 첨부 변환 경계: HTML은 호출자가 제공한 변환기가 필요
+- 플랫폼: LinkedIn; 인식하는 원본 범위: Posts API `commentary`, 단일 `media`, `multiImage.images`; 첨부 변환 경계: 미디어 URN은 다운로드 URL로 취급하지 않음
+- 플랫폼: YouTube; 인식하는 원본 범위: Video `snippet`과 `status`; 첨부 변환 경계: API 메타데이터는 영상 파일이 아니므로 영상 원본 등록이 필요
+- 플랫폼: Pixiv / ArtStation / 기타; 인식하는 원본 범위: `ExternalPost`를 통한 앱의 명시적 정규화; 첨부 변환 경계: 미검증 네이티브 JSON은 차단 결과 반환
 
 이 매핑은 모든 플랫폼 게시 유형과 모든 필드의 무손실 재현을 뜻하지 않는다.
 Tumblr의 미지원 블록 등은 차단하고, 레이아웃·서식 손실이나 원본 민감

@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/YouTube.md",
-    "sha256": "c60697fce1c1db92d32350f2ca5f9b4e21cfd760747a63355f87475d0de4a622",
-    "bytes": 6454,
-    "line_count": 116,
+    "sha256": "9e63811e962b348242f141736535e3a0d909e2280616f4129d7c854292f45a97",
+    "bytes": 6649,
+    "line_count": 114,
     "encoding": "utf-8",
     "language": "en"
   },
@@ -175,79 +175,84 @@
     },
     {
       "id": "b000021",
-      "kind": "table",
       "start_line": 67,
-      "end_line": 77,
-      "raw": "| Input | API field or behavior |\n| --- | --- |\n| `title` | Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`. |\n| `text`, `link` | `snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`. |\n| `tags` | Native `snippet.tags` array; not appended as description hashtags. |\n| `youtube.categoryId` | Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid. |\n| `visibility` | `status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public. |\n| `youtube.madeForKids` | Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration. |\n| `youtube.containsSyntheticMedia` | Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted. |\n| `youtube.notifySubscribers` | `notifySubscribers` request parameter; defaults to true. |\n| `media` | Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies. |\n",
-      "columns": [
-        "Input",
-        "API field or behavior"
-      ],
-      "rows": [
-        [
-          "`title`",
-          "Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`."
-        ],
-        [
-          "`text`, `link`",
-          "`snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`."
-        ],
-        [
-          "`tags`",
-          "Native `snippet.tags` array; not appended as description hashtags."
-        ],
-        [
-          "`youtube.categoryId`",
-          "Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid."
-        ],
-        [
-          "`visibility`",
-          "`status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public."
-        ],
-        [
-          "`youtube.madeForKids`",
-          "Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration."
-        ],
-        [
-          "`youtube.containsSyntheticMedia`",
-          "Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted."
-        ],
-        [
-          "`youtube.notifySubscribers`",
-          "`notifySubscribers` request parameter; defaults to true."
-        ],
-        [
-          "`media`",
-          "Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies."
-        ]
+      "end_line": 75,
+      "raw": "- Input: `title`; API field or behavior: Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`.\n- Input: `text`, `link`; API field or behavior: `snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`.\n- Input: `tags`; API field or behavior: Native `snippet.tags` array; not appended as description hashtags.\n- Input: `youtube.categoryId`; API field or behavior: Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid.\n- Input: `visibility`; API field or behavior: `status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public.\n- Input: `youtube.madeForKids`; API field or behavior: Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration.\n- Input: `youtube.containsSyntheticMedia`; API field or behavior: Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted.\n- Input: `youtube.notifySubscribers`; API field or behavior: `notifySubscribers` request parameter; defaults to true.\n- Input: `media`; API field or behavior: Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies.\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "Input: `title`; API field or behavior: Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `text`, `link`; API field or behavior: `snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `tags`; API field or behavior: Native `snippet.tags` array; not appended as description hashtags.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `youtube.categoryId`; API field or behavior: Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `visibility`; API field or behavior: `status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `youtube.madeForKids`; API field or behavior: Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `youtube.containsSyntheticMedia`; API field or behavior: Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `youtube.notifySubscribers`; API field or behavior: `notifySubscribers` request parameter; defaults to true.",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "Input: `media`; API field or behavior: Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies.",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000022",
       "kind": "blank",
-      "start_line": 78,
-      "end_line": 78,
+      "start_line": 76,
+      "end_line": 76,
       "raw": "\n"
     },
     {
       "id": "b000023",
       "kind": "paragraph",
-      "start_line": 79,
-      "end_line": 84,
+      "start_line": 77,
+      "end_line": 82,
       "raw": "Metadata UTF-8, title/description shape, visibility, category shape, credentials,\nscopes and local file requirements are checked before creating the session.\nYouTube remains authoritative for category IDs, tag limits, codecs, duration,\naccount/project restrictions and quotas. This module does not transcode, fetch\na supplied public video URL, create a thumbnail, schedule publication, create\na live broadcast or support community posts.\n"
     },
     {
       "id": "b000024",
       "kind": "blank",
-      "start_line": 85,
-      "end_line": 85,
+      "start_line": 83,
+      "end_line": 83,
       "raw": "\n"
     },
     {
       "id": "b000025",
       "kind": "heading",
-      "start_line": 86,
-      "end_line": 86,
+      "start_line": 84,
+      "end_line": 84,
       "raw": "## Upload sequence and recovery\n",
       "level": 2,
       "title": "Upload sequence and recovery"
@@ -255,15 +260,15 @@
     {
       "id": "b000026",
       "kind": "blank",
-      "start_line": 87,
-      "end_line": 87,
+      "start_line": 85,
+      "end_line": 85,
       "raw": "\n"
     },
     {
       "id": "b000027",
       "kind": "list",
-      "start_line": 88,
-      "end_line": 98,
+      "start_line": 86,
+      "end_line": 96,
       "raw": "1. POST metadata JSON to\n   `https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet%2Cstatus&notifySubscribers=...`,\n   with bearer authorization, `X-Upload-Content-Type` and `X-Upload-Content-Length`.\n2. Validate the returned `Location` against the exact official upload endpoint.\n3. Stream the file to that URL using PUT, `Content-Length` and `Content-Range`.\n   Non-final chunks are 4 MiB, a multiple of the required 256 KiB unit.\n4. On HTTP 308, parse `Range: bytes=0-N` and continue from `N + 1`. Reject\n   malformed, regressing or out-of-bounds acknowledgements.\n5. After a transport/server interruption, query the same session with an empty\n   PUT and `Content-Range: bytes */TOTAL`. Resume only at the confirmed offset,\n   or use the completed video resource returned by the status query.\n",
       "items": [
         {
@@ -296,43 +301,43 @@
     {
       "id": "b000028",
       "kind": "blank",
-      "start_line": 99,
-      "end_line": 99,
+      "start_line": 97,
+      "end_line": 97,
       "raw": "\n"
     },
     {
       "id": "b000029",
       "kind": "paragraph",
-      "start_line": 100,
-      "end_line": 104,
+      "start_line": 98,
+      "end_line": 102,
       "raw": "Recovery queries share a bounded budget with exponential backoff. Cancellation,\nrate limits and unreconciled completion are surfaced without creating another\nsession. A successful upload returns the video ID and watch URL; YouTube's later\ntranscoding, moderation and actual visibility remain separate. A private upload\nalso has a watch URL, which does not imply public access.\n"
     },
     {
       "id": "b000030",
       "kind": "blank",
-      "start_line": 105,
-      "end_line": 105,
+      "start_line": 103,
+      "end_line": 103,
       "raw": "\n"
     },
     {
       "id": "b000031",
       "kind": "paragraph",
-      "start_line": 106,
-      "end_line": 109,
+      "start_line": 104,
+      "end_line": 107,
       "raw": "There is no persistent upload session/checkpoint API. If the process exits or\nthe recovery budget is exhausted, preserve the application intent and reconcile\nthe channel before retrying. Do not store tokens or session URLs in public job\nsnapshots. See [execution contracts](Execution.md) for error and TLS behavior.\n"
     },
     {
       "id": "b000032",
       "kind": "blank",
-      "start_line": 110,
-      "end_line": 110,
+      "start_line": 108,
+      "end_line": 108,
       "raw": "\n"
     },
     {
       "id": "b000033",
       "kind": "heading",
-      "start_line": 111,
-      "end_line": 111,
+      "start_line": 109,
+      "end_line": 109,
       "raw": "## Official API references\n",
       "level": 2,
       "title": "Official API references"
@@ -340,15 +345,15 @@
     {
       "id": "b000034",
       "kind": "blank",
-      "start_line": 112,
-      "end_line": 112,
+      "start_line": 110,
+      "end_line": 110,
       "raw": "\n"
     },
     {
       "id": "b000035",
       "kind": "list",
-      "start_line": 113,
-      "end_line": 116,
+      "start_line": 111,
+      "end_line": 114,
       "raw": "- [videos.insert](https://developers.google.com/youtube/data/reference/rest/v3/videos/insert)\n- [Resumable upload protocol](https://developers.google.com/youtube/data/guides/using_resumable_upload_protocol)\n- [Video resource and metadata](https://developers.google.com/youtube/data/reference/rest/v3/videos)\n- [OAuth authentication](https://developers.google.com/youtube/v3/guides/authentication)\n",
       "items": [
         {
@@ -413,7 +418,7 @@
       "level": 2,
       "title": "Upload sequence and recovery",
       "anchor": "upload-sequence-and-recovery",
-      "start_line": 86
+      "start_line": 84
     },
     {
       "block_id": "b000033",
@@ -421,28 +426,28 @@
       "level": 2,
       "title": "Official API references",
       "anchor": "official-api-references",
-      "start_line": 111
+      "start_line": 109
     }
   ],
   "indexes": {
     "directive_candidates": [
       {
         "block_id": "b000021",
-        "line": 69,
-        "text": "| `title` | Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`. |",
+        "line": 67,
+        "text": "- Input: `title`; API field or behavior: Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`.",
         "basis": "lexical_match",
-        "context": "table"
+        "context": "list"
       },
       {
         "block_id": "b000027",
-        "line": 93,
+        "line": 91,
         "text": "Non-final chunks are 4 MiB, a multiple of the required 256 KiB unit.",
         "basis": "lexical_match",
         "context": "list"
       },
       {
         "block_id": "b000031",
-        "line": 108,
+        "line": 106,
         "text": "the channel before retrying. Do not store tokens or session URLs in public job",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -455,84 +460,38 @@
         "label": "execution contracts",
         "target": "Execution.md",
         "kind": "relative",
-        "line": 109
+        "line": 107
       },
       {
         "block_id": "b000035",
         "label": "videos.insert",
         "target": "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert",
         "kind": "external",
-        "line": 113
+        "line": 111
       },
       {
         "block_id": "b000035",
         "label": "Resumable upload protocol",
         "target": "https://developers.google.com/youtube/data/guides/using_resumable_upload_protocol",
         "kind": "external",
-        "line": 114
+        "line": 112
       },
       {
         "block_id": "b000035",
         "label": "Video resource and metadata",
         "target": "https://developers.google.com/youtube/data/reference/rest/v3/videos",
         "kind": "external",
-        "line": 115
+        "line": 113
       },
       {
         "block_id": "b000035",
         "label": "OAuth authentication",
         "target": "https://developers.google.com/youtube/v3/guides/authentication",
         "kind": "external",
-        "line": 116
+        "line": 114
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000021",
-        "columns": [
-          "Input",
-          "API field or behavior"
-        ],
-        "rows": [
-          [
-            "`title`",
-            "Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`."
-          ],
-          [
-            "`text`, `link`",
-            "`snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`."
-          ],
-          [
-            "`tags`",
-            "Native `snippet.tags` array; not appended as description hashtags."
-          ],
-          [
-            "`youtube.categoryId`",
-            "Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid."
-          ],
-          [
-            "`visibility`",
-            "`status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public."
-          ],
-          [
-            "`youtube.madeForKids`",
-            "Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration."
-          ],
-          [
-            "`youtube.containsSyntheticMedia`",
-            "Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted."
-          ],
-          [
-            "`youtube.notifySubscribers`",
-            "`notifySubscribers` request parameter; defaults to true."
-          ],
-          [
-            "`media`",
-            "Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies."
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

@@ -100,18 +100,16 @@ query Profile($input: SocialRequestInput!) {
 `Accept-Language`, `X-RestLi-Method`만 허용한다. GraphQL 객체 리터럴에서
 하이픈 대신 밑줄을 사용할 수 있다.
 
-| 플랫폼 | 기본 공식 API 주소 | 추가 `apiFamily` |
-| --- | --- | --- |
-| X | `https://api.x.com` | 없음 |
-| Facebook | `https://graph.facebook.com/{apiVersion}` | `video`: `graph-video.facebook.com` |
-| Instagram | `https://graph.instagram.com/{apiVersion}` | `facebook`: `graph.facebook.com` |
-| Threads | `https://graph.threads.net/v1.0` | 없음 |
-| Pinterest | `https://api.pinterest.com/v5` | 없음 |
-| Tumblr | `https://api.tumblr.com/v2` | 없음 |
-| Mastodon | 호스트가 지정한 HTTPS 인스턴스 원점 | 없음 |
-| LinkedIn | `https://api.linkedin.com/rest` | `v2`: `https://api.linkedin.com/v2` |
-| YouTube | `https://www.googleapis.com/youtube/v3` | `upload`: `/upload/youtube/v3` |
-| Pixiv·ArtStation | 미지원 | 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음 |
+- 플랫폼: X; 기본 공식 API 주소: `https://api.x.com`; 추가 `apiFamily`: 없음
+- 플랫폼: Facebook; 기본 공식 API 주소: `https://graph.facebook.com/{apiVersion}`; 추가 `apiFamily`: `video`: `graph-video.facebook.com`
+- 플랫폼: Instagram; 기본 공식 API 주소: `https://graph.instagram.com/{apiVersion}`; 추가 `apiFamily`: `facebook`: `graph.facebook.com`
+- 플랫폼: Threads; 기본 공식 API 주소: `https://graph.threads.net/v1.0`; 추가 `apiFamily`: 없음
+- 플랫폼: Pinterest; 기본 공식 API 주소: `https://api.pinterest.com/v5`; 추가 `apiFamily`: 없음
+- 플랫폼: Tumblr; 기본 공식 API 주소: `https://api.tumblr.com/v2`; 추가 `apiFamily`: 없음
+- 플랫폼: Mastodon; 기본 공식 API 주소: 호스트가 지정한 HTTPS 인스턴스 원점; 추가 `apiFamily`: 없음
+- 플랫폼: LinkedIn; 기본 공식 API 주소: `https://api.linkedin.com/rest`; 추가 `apiFamily`: `v2`: `https://api.linkedin.com/v2`
+- 플랫폼: YouTube; 기본 공식 API 주소: `https://www.googleapis.com/youtube/v3`; 추가 `apiFamily`: `upload`: `/upload/youtube/v3`
+- 플랫폼: Pixiv·ArtStation; 기본 공식 API 주소: 미지원; 추가 `apiFamily`: 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음
 
 Meta의 `apiVersion`과 LinkedIn `rest`의 YYYYMM 버전은 호스트가 명시한다.
 LinkedIn의 `v2/userinfo`에는 마케팅 API 버전 헤더를 붙이지 않는다. X API는

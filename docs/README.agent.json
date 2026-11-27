@@ -10,7 +10,7 @@
   },
   "source": {
     "path": "docs/README.md",
-    "sha256": "8d0b37bc57bc370439e0f61a0ea9b7093655f6df04687e3b2c07fb56c8d2cb9d",
+    "sha256": "ffc5eeb04190b2114119462d8e686739902441c27653cf75ed74331467a80aa4",
     "bytes": 990,
     "line_count": 19,
     "encoding": "utf-8",
@@ -80,7 +80,7 @@
       "kind": "table",
       "start_line": 8,
       "end_line": 18,
-      "raw": "| Document | Agent JSON |\n| --- | --- |\n| [`AGENT.md`](../AGENT.md) | [JSON](entrypoints/AGENT.agent.json) |\n| [`README.md`](../README.md) | [JSON](entrypoints/README.agent.json) |\n| [`docs/Execution.md`](Execution.md) | [JSON](Execution.agent.json) |\n| [`docs/Providers.md`](Providers.md) | [JSON](Providers.agent.json) |\n| [`docs/Review.md`](Review.md) | [JSON](Review.agent.json) |\n| [`docs/Verification.md`](Verification.md) | [JSON](Verification.agent.json) |\n| [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md) | [JSON](WindowsBuildAndRun.agent.json) |\n| [`docs/YouTube.md`](YouTube.md) | [JSON](YouTube.agent.json) |\n| [`docs/documentation-structure.md`](documentation-structure.md) | [JSON](documentation-structure.agent.json) |\n",
+      "raw": "| Document | Agent JSON |\n| --- | --- |\n| [`AGENT.md`](../AGENT.md) | [JSON](Entrypoints/AGENT.agent.json) |\n| [`README.md`](../README.md) | [JSON](Entrypoints/README.agent.json) |\n| [`docs/Execution.md`](Execution.md) | [JSON](Execution.agent.json) |\n| [`docs/Providers.md`](Providers.md) | [JSON](Providers.agent.json) |\n| [`docs/Review.md`](Review.md) | [JSON](Review.agent.json) |\n| [`docs/Verification.md`](Verification.md) | [JSON](Verification.agent.json) |\n| [`docs/WindowsBuildAndRun.md`](WindowsBuildAndRun.md) | [JSON](WindowsBuildAndRun.agent.json) |\n| [`docs/YouTube.md`](YouTube.md) | [JSON](YouTube.agent.json) |\n| [`docs/documentation-structure.md`](documentation-structure.md) | [JSON](documentation-structure.agent.json) |\n",
       "columns": [
         "Document",
         "Agent JSON"
@@ -88,11 +88,11 @@
       "rows": [
         [
           "[`AGENT.md`](../AGENT.md)",
-          "[JSON](entrypoints/AGENT.agent.json)"
+          "[JSON](Entrypoints/AGENT.agent.json)"
         ],
         [
           "[`README.md`](../README.md)",
-          "[JSON](entrypoints/README.agent.json)"
+          "[JSON](Entrypoints/README.agent.json)"
         ],
         [
           "[`docs/Execution.md`](Execution.md)",
@@ -164,7 +164,7 @@
       {
         "block_id": "b000008",
         "label": "JSON",
-        "target": "entrypoints/AGENT.agent.json",
+        "target": "Entrypoints/AGENT.agent.json",
         "kind": "relative",
         "line": 10
       },
@@ -178,7 +178,7 @@
       {
         "block_id": "b000008",
         "label": "JSON",
-        "target": "entrypoints/README.agent.json",
+        "target": "Entrypoints/README.agent.json",
         "kind": "relative",
         "line": 11
       },
@@ -291,11 +291,11 @@
         "rows": [
           [
             "[`AGENT.md`](../AGENT.md)",
-            "[JSON](entrypoints/AGENT.agent.json)"
+            "[JSON](Entrypoints/AGENT.agent.json)"
           ],
           [
             "[`README.md`](../README.md)",
-            "[JSON](entrypoints/README.agent.json)"
+            "[JSON](Entrypoints/README.agent.json)"
           ],
           [
             "[`docs/Execution.md`](Execution.md)",
