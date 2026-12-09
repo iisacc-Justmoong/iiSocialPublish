@@ -244,9 +244,30 @@
         "context": "paragraph"
       },
       {
+        "block_id": "b000013",
+        "line": 40,
+        "text": "Only HTTPS URLs without embedded user information are accepted. Peer/hostname",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
         "block_id": "b000015",
         "line": 58,
         "text": "larger/longer videos must transcode to the provider's supported limits first.",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000017",
+        "line": 60,
+        "text": "OAuth tokens are attached only to fixed official API hosts (or the configured",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000017",
+        "line": 61,
+        "text": "Mastodon instance). Signed Pinterest object-storage uploads receive only upload",
         "basis": "lexical_match",
         "context": "paragraph"
       },
@@ -291,6 +312,13 @@
         "text": "video PUT must omit it. A token with only `w_member_social` cannot GET Images API",
         "basis": "lexical_match",
         "context": "paragraph"
+      },
+      {
+        "block_id": "b000021",
+        "line": 84,
+        "text": "without that forbidden GET. Image status polling is used only for grants that",
+        "basis": "lexical_match",
+        "context": "paragraph"
       }
     ],
     "commands": [],
@@ -298,7 +326,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

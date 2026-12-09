@@ -1,10 +1,12 @@
 cmake_minimum_required(VERSION 3.24)
 project(iiSocialIntegration VERSION 0.2.0 LANGUAGES CXX)
 set(iiSocialIntegration_SPDX_LICENSE "Apache-2.0")
+include(./cmake/ModuleImports.cmake)
 include(GNUInstallDirs)
 include(CMakePackageConfigHelpers)
 include(CTest)
 option(BUILD_SHARED_LIBS "Build iiSocialIntegration as a shared library" ON)
+find_package(iiSDKCore 0.20 CONFIG REQUIRED COMPONENTS Contracts)
 find_package(CURL 7.68 REQUIRED)
 find_package(LibXml2 2.9 REQUIRED)
 find_package(Threads REQUIRED)
@@ -42,7 +44,7 @@ target_include_directories(iiSocialIntegration PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_BINARY_DIR}/include>
     $<INSTALL_INTERFACE:${CMAKE_INSTALL_INCLUDEDIR}>
     PRIVATE third_party src/Transport)
-target_link_libraries(iiSocialIntegration PRIVATE CURL::libcurl LibXml2::LibXml2 Threads::Threads)
+target_link_libraries(iiSocialIntegration PUBLIC iiSDKCore::Contracts PRIVATE CURL::libcurl LibXml2::LibXml2 Threads::Threads)
 if(MSVC)
     target_compile_options(iiSocialIntegration PUBLIC /utf-8 PRIVATE /W4 /permissive-)
 else()

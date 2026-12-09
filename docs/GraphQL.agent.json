@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/GraphQL.md",
-    "sha256": "43a03185d3c22fbb0da2f6913e73968d6edf658f6ad2ce95379e23b09ae9617c",
-    "bytes": 11673,
-    "line_count": 201,
+    "sha256": "636fa205c77c00cb629fd82a3e3123776b820cad54a94595d1110f7a790f643e",
+    "bytes": 12121,
+    "line_count": 199,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -275,94 +275,89 @@
     },
     {
       "id": "b000033",
-      "kind": "table",
       "start_line": 103,
-      "end_line": 114,
-      "raw": "| 플랫폼 | 기본 공식 API 주소 | 추가 `apiFamily` |\n| --- | --- | --- |\n| X | `https://api.x.com` | 없음 |\n| Facebook | `https://graph.facebook.com/{apiVersion}` | `video`: `graph-video.facebook.com` |\n| Instagram | `https://graph.instagram.com/{apiVersion}` | `facebook`: `graph.facebook.com` |\n| Threads | `https://graph.threads.net/v1.0` | 없음 |\n| Pinterest | `https://api.pinterest.com/v5` | 없음 |\n| Tumblr | `https://api.tumblr.com/v2` | 없음 |\n| Mastodon | 호스트가 지정한 HTTPS 인스턴스 원점 | 없음 |\n| LinkedIn | `https://api.linkedin.com/rest` | `v2`: `https://api.linkedin.com/v2` |\n| YouTube | `https://www.googleapis.com/youtube/v3` | `upload`: `/upload/youtube/v3` |\n| Pixiv·ArtStation | 미지원 | 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음 |\n",
-      "columns": [
-        "플랫폼",
-        "기본 공식 API 주소",
-        "추가 `apiFamily`"
-      ],
-      "rows": [
-        [
-          "X",
-          "`https://api.x.com`",
-          "없음"
-        ],
-        [
-          "Facebook",
-          "`https://graph.facebook.com/{apiVersion}`",
-          "`video`: `graph-video.facebook.com`"
-        ],
-        [
-          "Instagram",
-          "`https://graph.instagram.com/{apiVersion}`",
-          "`facebook`: `graph.facebook.com`"
-        ],
-        [
-          "Threads",
-          "`https://graph.threads.net/v1.0`",
-          "없음"
-        ],
-        [
-          "Pinterest",
-          "`https://api.pinterest.com/v5`",
-          "없음"
-        ],
-        [
-          "Tumblr",
-          "`https://api.tumblr.com/v2`",
-          "없음"
-        ],
-        [
-          "Mastodon",
-          "호스트가 지정한 HTTPS 인스턴스 원점",
-          "없음"
-        ],
-        [
-          "LinkedIn",
-          "`https://api.linkedin.com/rest`",
-          "`v2`: `https://api.linkedin.com/v2`"
-        ],
-        [
-          "YouTube",
-          "`https://www.googleapis.com/youtube/v3`",
-          "`upload`: `/upload/youtube/v3`"
-        ],
-        [
-          "Pixiv·ArtStation",
-          "미지원",
-          "검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음"
-        ]
+      "end_line": 112,
+      "raw": "- 플랫폼: X; 기본 공식 API 주소: `https://api.x.com`; 추가 `apiFamily`: 없음\n- 플랫폼: Facebook; 기본 공식 API 주소: `https://graph.facebook.com/{apiVersion}`; 추가 `apiFamily`: `video`: `graph-video.facebook.com`\n- 플랫폼: Instagram; 기본 공식 API 주소: `https://graph.instagram.com/{apiVersion}`; 추가 `apiFamily`: `facebook`: `graph.facebook.com`\n- 플랫폼: Threads; 기본 공식 API 주소: `https://graph.threads.net/v1.0`; 추가 `apiFamily`: 없음\n- 플랫폼: Pinterest; 기본 공식 API 주소: `https://api.pinterest.com/v5`; 추가 `apiFamily`: 없음\n- 플랫폼: Tumblr; 기본 공식 API 주소: `https://api.tumblr.com/v2`; 추가 `apiFamily`: 없음\n- 플랫폼: Mastodon; 기본 공식 API 주소: 호스트가 지정한 HTTPS 인스턴스 원점; 추가 `apiFamily`: 없음\n- 플랫폼: LinkedIn; 기본 공식 API 주소: `https://api.linkedin.com/rest`; 추가 `apiFamily`: `v2`: `https://api.linkedin.com/v2`\n- 플랫폼: YouTube; 기본 공식 API 주소: `https://www.googleapis.com/youtube/v3`; 추가 `apiFamily`: `upload`: `/upload/youtube/v3`\n- 플랫폼: Pixiv·ArtStation; 기본 공식 API 주소: 미지원; 추가 `apiFamily`: 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음\n",
+      "kind": "list",
+      "items": [
+        {
+          "marker": "-",
+          "text": "플랫폼: X; 기본 공식 API 주소: `https://api.x.com`; 추가 `apiFamily`: 없음",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Facebook; 기본 공식 API 주소: `https://graph.facebook.com/{apiVersion}`; 추가 `apiFamily`: `video`: `graph-video.facebook.com`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Instagram; 기본 공식 API 주소: `https://graph.instagram.com/{apiVersion}`; 추가 `apiFamily`: `facebook`: `graph.facebook.com`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Threads; 기본 공식 API 주소: `https://graph.threads.net/v1.0`; 추가 `apiFamily`: 없음",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Pinterest; 기본 공식 API 주소: `https://api.pinterest.com/v5`; 추가 `apiFamily`: 없음",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Tumblr; 기본 공식 API 주소: `https://api.tumblr.com/v2`; 추가 `apiFamily`: 없음",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Mastodon; 기본 공식 API 주소: 호스트가 지정한 HTTPS 인스턴스 원점; 추가 `apiFamily`: 없음",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: LinkedIn; 기본 공식 API 주소: `https://api.linkedin.com/rest`; 추가 `apiFamily`: `v2`: `https://api.linkedin.com/v2`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: YouTube; 기본 공식 API 주소: `https://www.googleapis.com/youtube/v3`; 추가 `apiFamily`: `upload`: `/upload/youtube/v3`",
+          "checked": null
+        },
+        {
+          "marker": "-",
+          "text": "플랫폼: Pixiv·ArtStation; 기본 공식 API 주소: 미지원; 추가 `apiFamily`: 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음",
+          "checked": null
+        }
       ]
     },
     {
       "id": "b000034",
       "kind": "blank",
-      "start_line": 115,
-      "end_line": 115,
+      "start_line": 113,
+      "end_line": 113,
       "raw": "\n"
     },
     {
       "id": "b000035",
       "kind": "paragraph",
-      "start_line": 116,
-      "end_line": 120,
+      "start_line": 114,
+      "end_line": 118,
       "raw": "Meta의 `apiVersion`과 LinkedIn `rest`의 YYYYMM 버전은 호스트가 명시한다.\nLinkedIn의 `v2/userinfo`에는 마케팅 API 버전 헤더를 붙이지 않는다. X API는\n`allowBillableRequests`가 명시적으로 활성화된 계정에서만 호출한다.\n`providers.officialApi`는 이 브리지에 공식 API 원점이 구성되었다는 의미이지,\n모든 개별 엔드포인트·권한이 승인되었음을 뜻하지 않는다.\n"
     },
     {
       "id": "b000036",
       "kind": "blank",
-      "start_line": 121,
-      "end_line": 121,
+      "start_line": 119,
+      "end_line": 119,
       "raw": "\n"
     },
     {
       "id": "b000037",
       "kind": "heading",
-      "start_line": 122,
-      "end_line": 122,
+      "start_line": 120,
+      "end_line": 120,
       "raw": "## 기존 게시 기능\n",
       "level": 2,
       "title": "기존 게시 기능"
@@ -370,15 +365,15 @@
     {
       "id": "b000038",
       "kind": "blank",
-      "start_line": 123,
-      "end_line": 123,
+      "start_line": 121,
+      "end_line": 121,
       "raw": "\n"
     },
     {
       "id": "b000039",
       "kind": "fenced_code",
-      "start_line": 124,
-      "end_line": 128,
+      "start_line": 122,
+      "end_line": 126,
       "raw": "```graphql\nmutation Publish($input: SocialPublishInput!) {\n  publish(input: $input) { published postId error requiresReconciliation }\n}\n```\n",
       "language": "graphql",
       "code": "mutation Publish($input: SocialPublishInput!) {\n  publish(input: $input) { published postId error requiresReconciliation }\n}\n",
@@ -387,29 +382,29 @@
     {
       "id": "b000040",
       "kind": "blank",
-      "start_line": 129,
-      "end_line": 129,
+      "start_line": 127,
+      "end_line": 127,
       "raw": "\n"
     },
     {
       "id": "b000041",
       "kind": "paragraph",
-      "start_line": 130,
-      "end_line": 138,
+      "start_line": 128,
+      "end_line": 136,
       "raw": "`input`은 `platform`과 `post`를 받는다. `post`의 필드는 C++ `Post`와\n같은 `text`, `title`, `link`, `tags`, `media`, `coverImageUrl`,\n`visibility`, `contentWarning`, `sensitive`, `madeWithAi`, `idempotencyKey`,\n`replyToId`, `language`, `replyControl`, `youtube`이다. 미디어 항목은\n`kind`(`image` 또는 `video`), `localFile`, `publicUrl`, `mimeType`,\n`altText`를 사용한다. 로컬 경로는 신뢰된 호스트만 공급해야 한다.\n제공자별 지원 형식·권한·업로드 제한은 [게시 제공자 명세](Providers.md)와\n[실행 명세](Execution.md)를 따른다. 일반 `request`의 인라인 본문과 응답에는\n크기 제한이 있으므로 대용량 게시 미디어는 기존 스트리밍 퍼블리셔를 사용한다.\n"
     },
     {
       "id": "b000042",
       "kind": "blank",
-      "start_line": 139,
-      "end_line": 139,
+      "start_line": 137,
+      "end_line": 137,
       "raw": "\n"
     },
     {
       "id": "b000043",
       "kind": "heading",
-      "start_line": 140,
-      "end_line": 140,
+      "start_line": 138,
+      "end_line": 138,
       "raw": "## C++와 Python\n",
       "level": 2,
       "title": "C++와 Python"
@@ -417,15 +412,15 @@
     {
       "id": "b000044",
       "kind": "blank",
-      "start_line": 141,
-      "end_line": 141,
+      "start_line": 139,
+      "end_line": 139,
       "raw": "\n"
     },
     {
       "id": "b000045",
       "kind": "fenced_code",
-      "start_line": 142,
-      "end_line": 154,
+      "start_line": 140,
+      "end_line": 152,
       "raw": "```cpp\n#include <iiSocialIntegration/GraphQL.h>\nusing namespace iiSocialIntegration;\n\nCurlTransport transport;\nGraphQLGateway gateway(transport, [](Platform provider) -> std::optional<Account> {\n    // 앱의 인증 저장소에서 해당 제공자 계정을 가져온다.\n    return accountForProvider(provider);\n});\nGraphQLDocument document{queryText, variablesJson, \"Profile\"};\nauto result = gateway.execute(document, stopToken);\n// result.responseJson은 GraphQL 응답 봉투이고 result.error는 전송 상태이다.\n```\n",
       "language": "cpp",
       "code": "#include <iiSocialIntegration/GraphQL.h>\nusing namespace iiSocialIntegration;\n\nCurlTransport transport;\nGraphQLGateway gateway(transport, [](Platform provider) -> std::optional<Account> {\n    // 앱의 인증 저장소에서 해당 제공자 계정을 가져온다.\n    return accountForProvider(provider);\n});\nGraphQLDocument document{queryText, variablesJson, \"Profile\"};\nauto result = gateway.execute(document, stopToken);\n// result.responseJson은 GraphQL 응답 봉투이고 result.error는 전송 상태이다.\n",
@@ -434,29 +429,29 @@
     {
       "id": "b000046",
       "kind": "blank",
-      "start_line": 155,
-      "end_line": 155,
+      "start_line": 153,
+      "end_line": 153,
       "raw": "\n"
     },
     {
       "id": "b000047",
       "kind": "paragraph",
-      "start_line": 156,
-      "end_line": 157,
+      "start_line": 154,
+      "end_line": 155,
       "raw": "설치된 Python 파일은 `lib/python/iiSocialIntegration.py`에 있다. 네이티브 공유\n라이브러리를 명시하거나 시스템 로더가 찾을 수 있도록 설정한다.\n"
     },
     {
       "id": "b000048",
       "kind": "blank",
-      "start_line": 158,
-      "end_line": 158,
+      "start_line": 156,
+      "end_line": 156,
       "raw": "\n"
     },
     {
       "id": "b000049",
       "kind": "fenced_code",
-      "start_line": 159,
-      "end_line": 166,
+      "start_line": 157,
+      "end_line": 164,
       "raw": "```python\nfrom iiSocialIntegration import GraphQLClient\n\nclient = GraphQLClient(library_path)\nresult = client.execute(query, variables, operation_name=\"Profile\",\n                        accounts={\"mastodon\": account_from_secure_store})\nresponse = result[\"response\"]\n```\n",
       "language": "python",
       "code": "from iiSocialIntegration import GraphQLClient\n\nclient = GraphQLClient(library_path)\nresult = client.execute(query, variables, operation_name=\"Profile\",\n                        accounts={\"mastodon\": account_from_secure_store})\nresponse = result[\"response\"]\n",
@@ -465,29 +460,29 @@
     {
       "id": "b000050",
       "kind": "blank",
-      "start_line": 167,
-      "end_line": 167,
+      "start_line": 165,
+      "end_line": 165,
       "raw": "\n"
     },
     {
       "id": "b000051",
       "kind": "paragraph",
-      "start_line": 168,
-      "end_line": 174,
+      "start_line": 166,
+      "end_line": 172,
       "raw": "Python 계정 객체는 `accessToken`, `instanceUrl`, `apiVersion`, `targetId`,\n`scopes`, `expiresAt`(Unix 초), `allowBillableRequests`,\n`allowSelfThreadReplies`를 사용할 수 있다. 원격 서버는\n`client.execute_remote(endpoint, query, variables, operation_name=..., access_token=...)`로\n호출한다. C 사용자는 `GraphQLC.h`의 JSON 호출 함수와 대응하는 해제 함수를 쓴다.\nPython 바인딩은 공유 라이브러리를 필요로 하며 네이티브 라이브러리 자체는 Python\n인터프리터를 요구하지 않는다.\n"
     },
     {
       "id": "b000052",
       "kind": "blank",
-      "start_line": 175,
-      "end_line": 175,
+      "start_line": 173,
+      "end_line": 173,
       "raw": "\n"
     },
     {
       "id": "b000053",
       "kind": "heading",
-      "start_line": 176,
-      "end_line": 176,
+      "start_line": 174,
+      "end_line": 174,
       "raw": "## 오류, 크기 및 수명\n",
       "level": 2,
       "title": "오류, 크기 및 수명"
@@ -495,43 +490,43 @@
     {
       "id": "b000054",
       "kind": "blank",
-      "start_line": 177,
-      "end_line": 177,
+      "start_line": 175,
+      "end_line": 175,
       "raw": "\n"
     },
     {
       "id": "b000055",
       "kind": "paragraph",
-      "start_line": 178,
-      "end_line": 187,
+      "start_line": 176,
+      "end_line": 185,
       "raw": "전체 문서와 모든 루트 입력을 먼저 검사하므로 잘못된 뒤쪽 필드 때문에 앞선 변경이\n실행되지는 않는다. 실행 중 독립 필드가 실패하면 그 필드는 `null`과 경로가 있는\nGraphQL 오류로 반환되고 다른 필드의 성공 데이터는 유지된다. HTTP 오류 응답은\n`status`, 허용된 응답 `headers`, JSON `body`로 받을 수 있다.\n`Set-Cookie`와 인증 헤더는 반환하지 않는다. JSON이 아닌 본문은 `body`가\n`null`이며 `bodyBase64`로 받을 수 있다. 본문과 GraphQL 데이터는 제공자에서\n받은 사적 정보를 포함할 수 있으므로 호출자가 접근과 기록을 관리해야 한다.\n페이지 이동용 `Link`와 업로드 등에 사용되는 `Location` 헤더도 반환한다.\n이 값에 임시 접근 권한이나 민감한 쿼리 값이 포함될 수 있으므로 기록하지 않아야\n하며 SDK가 해당 주소를 자동으로 따라가거나 토큰을 전달하지는 않는다.\n"
     },
     {
       "id": "b000056",
       "kind": "blank",
-      "start_line": 188,
-      "end_line": 188,
+      "start_line": 186,
+      "end_line": 186,
       "raw": "\n"
     },
     {
       "id": "b000057",
       "kind": "paragraph",
-      "start_line": 189,
-      "end_line": 194,
+      "start_line": 187,
+      "end_line": 192,
       "raw": "중단·전송 오류 뒤 변경 요청이 이미 전송되었거나 변경 요청이 5xx를 받으면\n`outcome_unknown`을 반환한다. 일반 `request`와 `sendGraphQL`은 자동\n재시도하지 않으며 호출자는 원격 상태를 확인해야 한다. `publish`는 기존\n퍼블리셔를 사용하므로 YouTube의 동일 업로드 세션에 대한 제한된 상태 확인·재개는\n기존 [실행 계약](Execution.md)을 따른다. 게시 결과의 `requiresReconciliation`도\n기존 퍼블리셔 결과를 그대로 반영한다. 취소는 C++ `stop_token`으로 전달한다.\n"
     },
     {
       "id": "b000058",
       "kind": "blank",
-      "start_line": 195,
-      "end_line": 195,
+      "start_line": 193,
+      "end_line": 193,
       "raw": "\n"
     },
     {
       "id": "b000059",
       "kind": "paragraph",
-      "start_line": 196,
-      "end_line": 201,
+      "start_line": 194,
+      "end_line": 199,
       "raw": "문서는 최대 64 KiB, 변수는 1 MiB, 루트 필드는 32개, 선택 필드는 128개이다.\n개별 응답 본문은 최대 2 MiB, 한 내부 브리지 요청의 전체 응답 본문은 최대 8 MiB이다.\n입력 변수와 응답 JSON은 최대 20단계의 중첩을 허용한다.\n기본 `CurlTransport`는 HTTPS와 인증서·호스트 검증을 강제하고 리다이렉트를\n따라가지 않는다. 호스트가 직접 제공하는 `Transport`는 동일한 보안 계약을\n지켜야 한다. 이 API는 신뢰된 앱 백엔드용이며 무인증 범용 프록시로 노출해서는 안 된다.\n"
     }
   ],
@@ -566,7 +561,7 @@
       "level": 2,
       "title": "기존 게시 기능",
       "anchor": "기존-게시-기능",
-      "start_line": 122
+      "start_line": 120
     },
     {
       "block_id": "b000043",
@@ -574,7 +569,7 @@
       "level": 2,
       "title": "C++와 Python",
       "anchor": "c와-python",
-      "start_line": 140
+      "start_line": 138
     },
     {
       "block_id": "b000053",
@@ -582,7 +577,7 @@
       "level": 2,
       "title": "오류, 크기 및 수명",
       "anchor": "오류-크기-및-수명",
-      "start_line": 176
+      "start_line": 174
     }
   ],
   "indexes": {
@@ -610,49 +605,49 @@
       },
       {
         "block_id": "b000035",
-        "line": 120,
+        "line": 118,
         "text": "모든 개별 엔드포인트·권한이 승인되었음을 뜻하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000041",
-        "line": 135,
+        "line": 133,
         "text": "`altText`를 사용한다. 로컬 경로는 신뢰된 호스트만 공급해야 한다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000051",
-        "line": 174,
+        "line": 172,
         "text": "인터프리터를 요구하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000055",
-        "line": 182,
+        "line": 180,
         "text": "`Set-Cookie`와 인증 헤더는 반환하지 않는다. JSON이 아닌 본문은 `body`가",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000055",
-        "line": 184,
+        "line": 182,
         "text": "받은 사적 정보를 포함할 수 있으므로 호출자가 접근과 기록을 관리해야 한다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000057",
-        "line": 191,
+        "line": 189,
         "text": "재시도하지 않으며 호출자는 원격 상태를 확인해야 한다. `publish`는 기존",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000059",
-        "line": 201,
+        "line": 199,
         "text": "지켜야 한다. 이 API는 신뢰된 앱 백엔드용이며 무인증 범용 프록시로 노출해서는 안 된다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -693,85 +688,24 @@
         "label": "게시 제공자 명세",
         "target": "Providers.md",
         "kind": "relative",
-        "line": 136
+        "line": 134
       },
       {
         "block_id": "b000041",
         "label": "실행 명세",
         "target": "Execution.md",
         "kind": "relative",
-        "line": 137
+        "line": 135
       },
       {
         "block_id": "b000057",
         "label": "실행 계약",
         "target": "Execution.md",
         "kind": "relative",
-        "line": 193
+        "line": 191
       }
     ],
-    "tables": [
-      {
-        "block_id": "b000033",
-        "columns": [
-          "플랫폼",
-          "기본 공식 API 주소",
-          "추가 `apiFamily`"
-        ],
-        "rows": [
-          [
-            "X",
-            "`https://api.x.com`",
-            "없음"
-          ],
-          [
-            "Facebook",
-            "`https://graph.facebook.com/{apiVersion}`",
-            "`video`: `graph-video.facebook.com`"
-          ],
-          [
-            "Instagram",
-            "`https://graph.instagram.com/{apiVersion}`",
-            "`facebook`: `graph.facebook.com`"
-          ],
-          [
-            "Threads",
-            "`https://graph.threads.net/v1.0`",
-            "없음"
-          ],
-          [
-            "Pinterest",
-            "`https://api.pinterest.com/v5`",
-            "없음"
-          ],
-          [
-            "Tumblr",
-            "`https://api.tumblr.com/v2`",
-            "없음"
-          ],
-          [
-            "Mastodon",
-            "호스트가 지정한 HTTPS 인스턴스 원점",
-            "없음"
-          ],
-          [
-            "LinkedIn",
-            "`https://api.linkedin.com/rest`",
-            "`v2`: `https://api.linkedin.com/v2`"
-          ],
-          [
-            "YouTube",
-            "`https://www.googleapis.com/youtube/v3`",
-            "`upload`: `/upload/youtube/v3`"
-          ],
-          [
-            "Pixiv·ArtStation",
-            "미지원",
-            "검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음"
-          ]
-        ]
-      }
-    ]
+    "tables": []
   },
   "provenance": {
     "generator": "workspace-docs",

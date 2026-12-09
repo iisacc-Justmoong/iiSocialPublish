@@ -64,17 +64,15 @@ image or public-media-URL publishing route.
 
 ## Metadata and media contract
 
-| Input | API field or behavior |
-| --- | --- |
-| `title` | Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`. |
-| `text`, `link` | `snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`. |
-| `tags` | Native `snippet.tags` array; not appended as description hashtags. |
-| `youtube.categoryId` | Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid. |
-| `visibility` | `status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public. |
-| `youtube.madeForKids` | Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration. |
-| `youtube.containsSyntheticMedia` | Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted. |
-| `youtube.notifySubscribers` | `notifySubscribers` request parameter; defaults to true. |
-| `media` | Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies. |
+- Input: `title`; API field or behavior: Required UTF-8 `snippet.title`; at most 100 Unicode code points, with no `<` or `>`.
+- Input: `text`, `link`; API field or behavior: `snippet.description`, joined with a newline; at most 5,000 UTF-8 bytes, with no `<` or `>`.
+- Input: `tags`; API field or behavior: Native `snippet.tags` array; not appended as description hashtags.
+- Input: `youtube.categoryId`; API field or behavior: Numeric `snippet.categoryId`; defaults to `22` (People & Blogs). The provider determines which IDs are valid.
+- Input: `visibility`; API field or behavior: `status.privacyStatus`: `public`, `unlisted` or `private`. Set explicitly for the intended audience; the common Post default is public.
+- Input: `youtube.madeForKids`; API field or behavior: Optional `status.selfDeclaredMadeForKids`. Omitted by default so the SDK does not invent an audience declaration.
+- Input: `youtube.containsSyntheticMedia`; API field or behavior: Optional `status.containsSyntheticMedia`, set explicitly according to YouTube's disclosure semantics. `madeWithAi` is not automatically substituted.
+- Input: `youtube.notifySubscribers`; API field or behavior: `notifySubscribers` request parameter; defaults to true.
+- Input: `media`; API field or behavior: Exactly one readable absolute local video, `video/*` or `application/octet-stream`; the adapter's existing 5 GiB safety cap applies.
 
 Metadata UTF-8, title/description shape, visibility, category shape, credentials,
 scopes and local file requirements are checked before creating the session.

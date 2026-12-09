@@ -107,11 +107,10 @@ The copyright notice is `Copyright (c) 2026 iisacc`. Attribution for this
 distribution is in [NOTICE](NOTICE). The Korean statement of the same policy
 is [docs/License.md](docs/License.md).
 
-iisacc products under Product are licensed under the GNU Affero General
-Public License (AGPL).
-
 Third-party and vendored code, libraries, fonts, tools, and model weights
 keep their original licenses.
+
+The installed CMake package exposes iiSDKCore Contracts as a public dependency.
 
 ## Source header layout
 
@@ -132,3 +131,10 @@ and verify a staged installed consumer after changing source/header paths.
 - Human documentation: [documentation index](docs/README.md).
 - Structured agent documentation: [agent index](docs/agent-index.json).
 <!-- workspace-docs:readme:end -->
+
+---
+수정: Codex (GPT-6) · 2026-12-10 00:16 KST · 라이선스 충돌 및 공통 기반 의존성 동기화
+
+## 작성·변경 기록
+
+- 변경: Codex | 2026-12-10T00:16:37+09:00 | 라이선스 충돌 및 공통 기반 의존성 동기화.
