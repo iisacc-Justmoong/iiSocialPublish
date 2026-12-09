@@ -376,8 +376,50 @@
       },
       {
         "block_id": "b000005",
+        "line": 11,
+        "text": "- Object: FacebookPublisher; Implemented route and media workflow: Page `/photos` uploads with `published=false` followed by `/feed` for text/photo albums; Graph Video `/videos` for a single video, followed by processing reads.; Required account configuration: Page access token, numeric Page ID, `pages_manage_posts`, `pages_read_engagement`, explicit Graph version. Personal profile posting is unsupported.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
         "line": 12,
         "text": "- Object: InstagramPublisher; Implemented route and media workflow: Instagram Login `/media`, container status, `/media_publish`; image, Reel or mixed image/video carousel.; Required account configuration: Professional account, numeric IG user ID, `instagram_business_basic`, `instagram_business_content_publish`, explicit Graph version. Media must be available at public HTTPS URLs.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 13,
+        "text": "- Object: ThreadsPublisher; Implemented route and media workflow: `/v1.0/{user}/threads`, container status, `/threads_publish`; text, image, video or carousel.; Required account configuration: Threads user token/ID, `threads_basic`, `threads_content_publish`; public HTTPS media URLs.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 14,
+        "text": "- Object: PinterestPublisher; Implemented route and media workflow: `/v5/pins` with `image_url` or `image_base64`; `/v5/media`, signed multipart video upload, media processing, then a `video_id` Pin.; Required account configuration: `pins:write`, `boards:read`, destination board ID, approved app/access tier. A video requires a cover image URL.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 15,
+        "text": "- Object: TumblrPublisher; Implemented route and media workflow: `/v2/blog/{blog}/posts` using Neue Post Format JSON and multipart `json` + identifier-mapped media parts. Text, images and video.; Required account configuration: OAuth2 `write` user token and an explicit blog hostname or immutable UUID.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 16,
+        "text": "- Object: MastodonPublisher; Implemented route and media workflow: Per-instance `/api/v2/instance`, `/api/v2/media`, async media reads, `/api/v1/statuses`.; Required account configuration: HTTPS instance origin, instance-issued token, `write:statuses` and `write:media` for attachments (or `write`). Instance attachment count is read at runtime. Visibility, content warning, sensitive flag, alt text and Idempotency-Key are supported.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 17,
+        "text": "- Object: LinkedInPublisher; Implemented route and media workflow: `/rest/images?action=initializeUpload`, media PUT and status; videos initialize, byte-range PUT with ordered ETags, finalize and status; `/rest/posts`. Text, image, multiple images or a single video.; Required account configuration: User token, explicit person/organization author URN, `w_member_social` or `w_organization_social` and organization role/access, explicit supported YYYYMM version.",
         "basis": "lexical_match",
         "context": "list"
       },
@@ -392,6 +434,13 @@
         "block_id": "b000005",
         "line": 19,
         "text": "- Object: UnsupportedPublisher (Pixiv); Implemented route and media workflow: Returns `unsupported` before any networking.; Required account configuration: No official public publishing contract was verified. This is a statement about verified integration support, not a claim that private partner APIs can never exist.",
+        "basis": "lexical_match",
+        "context": "list"
+      },
+      {
+        "block_id": "b000005",
+        "line": 20,
+        "text": "- Object: UnsupportedPublisher (ArtStation); Implemented route and media workflow: Returns `unsupported` before any networking.; Required account configuration: Same restriction; no undocumented project-upload or login-session endpoint is used.",
         "basis": "lexical_match",
         "context": "list"
       },
@@ -420,6 +469,13 @@
         "block_id": "b000015",
         "line": 53,
         "text": "server, or silently choose a board/Page/author. Image/video MIME types must",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000017",
+        "line": 65,
+        "text": "public visibility only. X's `madeWithAi` is a supported API disclosure, not a general provider",
         "basis": "lexical_match",
         "context": "paragraph"
       },
@@ -668,7 +724,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true
