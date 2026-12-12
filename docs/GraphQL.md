@@ -170,6 +170,8 @@ Python 계정 객체는 `accessToken`, `instanceUrl`, `apiVersion`, `targetId`,
 호출한다. C 사용자는 `GraphQLC.h`의 JSON 호출 함수와 대응하는 해제 함수를 쓴다.
 Python 바인딩은 공유 라이브러리를 필요로 하며 네이티브 라이브러리 자체는 Python
 인터프리터를 요구하지 않는다.
+Windows 공유 빌드는 C API 심볼을 내보내며 독립 소비자의 C·C++ 경계 호출을 빌드 트리에서 검증한다.
+오프라인 게시 및 루프백 TLS 검증에 필요한 합성 자료는 `resources/test-fixtures/`에 포함하며 실제 계정이나 사용자 미디어를 사용하지 않는다.
 
 ## 오류, 크기 및 수명
 

@@ -6,7 +6,9 @@
 #include <map>
 
 #ifdef _WIN32
-#define IISOCIAL_C_EXPORT __declspec(dllexport)
+// The shared target uses WINDOWS_EXPORT_ALL_SYMBOLS. Adding dllexport only
+// on the definition conflicts with the unannotated public C declaration.
+#define IISOCIAL_C_EXPORT
 #else
 #define IISOCIAL_C_EXPORT __attribute__((visibility("default")))
 #endif

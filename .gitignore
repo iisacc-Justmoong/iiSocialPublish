@@ -6,4 +6,5 @@
 **/*.iisacc.json
 
 /resources/.recovery/
-resources/
+/resources/*
+!/resources/test-fixtures/

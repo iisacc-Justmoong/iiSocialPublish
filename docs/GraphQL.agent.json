@@ -10,9 +10,9 @@
   },
   "source": {
     "path": "docs/GraphQL.md",
-    "sha256": "636fa205c77c00cb629fd82a3e3123776b820cad54a94595d1110f7a790f643e",
-    "bytes": 12121,
-    "line_count": 199,
+    "sha256": "dbe9f06e9971f214db58fe09a4c02f138a4b68505bbd2d973f241bc7748c75d1",
+    "bytes": 12438,
+    "line_count": 201,
     "encoding": "utf-8",
     "language": "ko"
   },
@@ -275,10 +275,10 @@
     },
     {
       "id": "b000033",
+      "kind": "list",
       "start_line": 103,
       "end_line": 112,
       "raw": "- 플랫폼: X; 기본 공식 API 주소: `https://api.x.com`; 추가 `apiFamily`: 없음\n- 플랫폼: Facebook; 기본 공식 API 주소: `https://graph.facebook.com/{apiVersion}`; 추가 `apiFamily`: `video`: `graph-video.facebook.com`\n- 플랫폼: Instagram; 기본 공식 API 주소: `https://graph.instagram.com/{apiVersion}`; 추가 `apiFamily`: `facebook`: `graph.facebook.com`\n- 플랫폼: Threads; 기본 공식 API 주소: `https://graph.threads.net/v1.0`; 추가 `apiFamily`: 없음\n- 플랫폼: Pinterest; 기본 공식 API 주소: `https://api.pinterest.com/v5`; 추가 `apiFamily`: 없음\n- 플랫폼: Tumblr; 기본 공식 API 주소: `https://api.tumblr.com/v2`; 추가 `apiFamily`: 없음\n- 플랫폼: Mastodon; 기본 공식 API 주소: 호스트가 지정한 HTTPS 인스턴스 원점; 추가 `apiFamily`: 없음\n- 플랫폼: LinkedIn; 기본 공식 API 주소: `https://api.linkedin.com/rest`; 추가 `apiFamily`: `v2`: `https://api.linkedin.com/v2`\n- 플랫폼: YouTube; 기본 공식 API 주소: `https://www.googleapis.com/youtube/v3`; 추가 `apiFamily`: `upload`: `/upload/youtube/v3`\n- 플랫폼: Pixiv·ArtStation; 기본 공식 API 주소: 미지원; 추가 `apiFamily`: 검증된 공식 통합 계약을 확보하기 전에는 전송하지 않음\n",
-      "kind": "list",
       "items": [
         {
           "marker": "-",
@@ -468,21 +468,21 @@
       "id": "b000051",
       "kind": "paragraph",
       "start_line": 166,
-      "end_line": 172,
-      "raw": "Python 계정 객체는 `accessToken`, `instanceUrl`, `apiVersion`, `targetId`,\n`scopes`, `expiresAt`(Unix 초), `allowBillableRequests`,\n`allowSelfThreadReplies`를 사용할 수 있다. 원격 서버는\n`client.execute_remote(endpoint, query, variables, operation_name=..., access_token=...)`로\n호출한다. C 사용자는 `GraphQLC.h`의 JSON 호출 함수와 대응하는 해제 함수를 쓴다.\nPython 바인딩은 공유 라이브러리를 필요로 하며 네이티브 라이브러리 자체는 Python\n인터프리터를 요구하지 않는다.\n"
+      "end_line": 174,
+      "raw": "Python 계정 객체는 `accessToken`, `instanceUrl`, `apiVersion`, `targetId`,\n`scopes`, `expiresAt`(Unix 초), `allowBillableRequests`,\n`allowSelfThreadReplies`를 사용할 수 있다. 원격 서버는\n`client.execute_remote(endpoint, query, variables, operation_name=..., access_token=...)`로\n호출한다. C 사용자는 `GraphQLC.h`의 JSON 호출 함수와 대응하는 해제 함수를 쓴다.\nPython 바인딩은 공유 라이브러리를 필요로 하며 네이티브 라이브러리 자체는 Python\n인터프리터를 요구하지 않는다.\nWindows 공유 빌드는 C API 심볼을 내보내며 독립 소비자의 C·C++ 경계 호출을 빌드 트리에서 검증한다.\n오프라인 게시 및 루프백 TLS 검증에 필요한 합성 자료는 `resources/test-fixtures/`에 포함하며 실제 계정이나 사용자 미디어를 사용하지 않는다.\n"
     },
     {
       "id": "b000052",
       "kind": "blank",
-      "start_line": 173,
-      "end_line": 173,
+      "start_line": 175,
+      "end_line": 175,
       "raw": "\n"
     },
     {
       "id": "b000053",
       "kind": "heading",
-      "start_line": 174,
-      "end_line": 174,
+      "start_line": 176,
+      "end_line": 176,
       "raw": "## 오류, 크기 및 수명\n",
       "level": 2,
       "title": "오류, 크기 및 수명"
@@ -490,43 +490,43 @@
     {
       "id": "b000054",
       "kind": "blank",
-      "start_line": 175,
-      "end_line": 175,
+      "start_line": 177,
+      "end_line": 177,
       "raw": "\n"
     },
     {
       "id": "b000055",
       "kind": "paragraph",
-      "start_line": 176,
-      "end_line": 185,
+      "start_line": 178,
+      "end_line": 187,
       "raw": "전체 문서와 모든 루트 입력을 먼저 검사하므로 잘못된 뒤쪽 필드 때문에 앞선 변경이\n실행되지는 않는다. 실행 중 독립 필드가 실패하면 그 필드는 `null`과 경로가 있는\nGraphQL 오류로 반환되고 다른 필드의 성공 데이터는 유지된다. HTTP 오류 응답은\n`status`, 허용된 응답 `headers`, JSON `body`로 받을 수 있다.\n`Set-Cookie`와 인증 헤더는 반환하지 않는다. JSON이 아닌 본문은 `body`가\n`null`이며 `bodyBase64`로 받을 수 있다. 본문과 GraphQL 데이터는 제공자에서\n받은 사적 정보를 포함할 수 있으므로 호출자가 접근과 기록을 관리해야 한다.\n페이지 이동용 `Link`와 업로드 등에 사용되는 `Location` 헤더도 반환한다.\n이 값에 임시 접근 권한이나 민감한 쿼리 값이 포함될 수 있으므로 기록하지 않아야\n하며 SDK가 해당 주소를 자동으로 따라가거나 토큰을 전달하지는 않는다.\n"
     },
     {
       "id": "b000056",
       "kind": "blank",
-      "start_line": 186,
-      "end_line": 186,
+      "start_line": 188,
+      "end_line": 188,
       "raw": "\n"
     },
     {
       "id": "b000057",
       "kind": "paragraph",
-      "start_line": 187,
-      "end_line": 192,
+      "start_line": 189,
+      "end_line": 194,
       "raw": "중단·전송 오류 뒤 변경 요청이 이미 전송되었거나 변경 요청이 5xx를 받으면\n`outcome_unknown`을 반환한다. 일반 `request`와 `sendGraphQL`은 자동\n재시도하지 않으며 호출자는 원격 상태를 확인해야 한다. `publish`는 기존\n퍼블리셔를 사용하므로 YouTube의 동일 업로드 세션에 대한 제한된 상태 확인·재개는\n기존 [실행 계약](Execution.md)을 따른다. 게시 결과의 `requiresReconciliation`도\n기존 퍼블리셔 결과를 그대로 반영한다. 취소는 C++ `stop_token`으로 전달한다.\n"
     },
     {
       "id": "b000058",
       "kind": "blank",
-      "start_line": 193,
-      "end_line": 193,
+      "start_line": 195,
+      "end_line": 195,
       "raw": "\n"
     },
     {
       "id": "b000059",
       "kind": "paragraph",
-      "start_line": 194,
-      "end_line": 199,
+      "start_line": 196,
+      "end_line": 201,
       "raw": "문서는 최대 64 KiB, 변수는 1 MiB, 루트 필드는 32개, 선택 필드는 128개이다.\n개별 응답 본문은 최대 2 MiB, 한 내부 브리지 요청의 전체 응답 본문은 최대 8 MiB이다.\n입력 변수와 응답 JSON은 최대 20단계의 중첩을 허용한다.\n기본 `CurlTransport`는 HTTPS와 인증서·호스트 검증을 강제하고 리다이렉트를\n따라가지 않는다. 호스트가 직접 제공하는 `Transport`는 동일한 보안 계약을\n지켜야 한다. 이 API는 신뢰된 앱 백엔드용이며 무인증 범용 프록시로 노출해서는 안 된다.\n"
     }
   ],
@@ -577,7 +577,7 @@
       "level": 2,
       "title": "오류, 크기 및 수명",
       "anchor": "오류-크기-및-수명",
-      "start_line": 174
+      "start_line": 176
     }
   ],
   "indexes": {
@@ -625,29 +625,36 @@
         "context": "paragraph"
       },
       {
-        "block_id": "b000055",
-        "line": 180,
-        "text": "`Set-Cookie`와 인증 헤더는 반환하지 않는다. JSON이 아닌 본문은 `body`가",
+        "block_id": "b000051",
+        "line": 174,
+        "text": "오프라인 게시 및 루프백 TLS 검증에 필요한 합성 자료는 `resources/test-fixtures/`에 포함하며 실제 계정이나 사용자 미디어를 사용하지 않는다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000055",
         "line": 182,
+        "text": "`Set-Cookie`와 인증 헤더는 반환하지 않는다. JSON이 아닌 본문은 `body`가",
+        "basis": "lexical_match",
+        "context": "paragraph"
+      },
+      {
+        "block_id": "b000055",
+        "line": 184,
         "text": "받은 사적 정보를 포함할 수 있으므로 호출자가 접근과 기록을 관리해야 한다.",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000057",
-        "line": 189,
+        "line": 191,
         "text": "재시도하지 않으며 호출자는 원격 상태를 확인해야 한다. `publish`는 기존",
         "basis": "lexical_match",
         "context": "paragraph"
       },
       {
         "block_id": "b000059",
-        "line": 199,
+        "line": 201,
         "text": "지켜야 한다. 이 API는 신뢰된 앱 백엔드용이며 무인증 범용 프록시로 노출해서는 안 된다.",
         "basis": "lexical_match",
         "context": "paragraph"
@@ -702,7 +709,7 @@
         "label": "실행 계약",
         "target": "Execution.md",
         "kind": "relative",
-        "line": 191
+        "line": 193
       }
     ],
     "tables": []
